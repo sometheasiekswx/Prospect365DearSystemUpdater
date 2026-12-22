@@ -27,4 +27,4 @@ tzdata==2022.7
 tzlocal==4.2
 urllib3==1.26.14
 Werkzeug==2.2.3
-zipp==3.14.0
+zipp==3.19.1
